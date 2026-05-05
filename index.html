@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="G.K Homes - Professional Construction, Interior Works, Tiles & Granite, Commercial Projects in Chennai. Building Your Dreams Into Reality." />
+  <meta name="keywords" content="construction company Chennai, interior works Chennai, tiles granite Chennai, commercial construction, G.K Homes" />
+  <meta name="author" content="G.K Homes" />
+  <meta property="og:title" content="G.K Homes - Building Your Dreams Into Reality" />
+  <meta property="og:description" content="Premium construction and interior solutions in Chennai" />
+  <meta property="og:type" content="website" />
+  <title>G.K Homes | Building Your Dreams Into Reality</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════ LOADER ═══════════════════════════════════════ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-crane">
+        <div class="crane-arm"></div>
+        <div class="crane-body"></div>
+        <div class="crane-hook"></div>
+      </div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="loaderBar"></div>
+      </div>
+      <p class="loader-text">Building Your Experience...</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ NAVBAR ═══════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-gk">GK</span>
+        <span class="logo-homes">HOMES</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#why-us" class="nav-link">Why Us</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta" id="navCta">Get a Quote</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════ HERO ═══════════════════════════════════════ -->
+  <section id="hero" style="background-image: url('images/hero_bg_1777972692938.png'); background-size: cover; background-position: center;">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-star"></i> Chennai's Premier Construction Company
+      </div>
+      <h1 class="hero-title">
+        Building Your<br/>
+        <span class="gradient-text">Dreams</span><br/>
+        Into Reality
+      </h1>
+      <p class="hero-sub">Professional construction &amp; interior solutions crafted with precision, passion, and unmatched expertise.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary" id="heroQuote">
+          <i class="fas fa-hard-hat"></i> Get a Quote
+        </a>
+        <a href="#projects" class="btn btn-outline" id="heroProjects">
+          <i class="fas fa-eye"></i> View Projects
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll Down</span>
+      <div class="scroll-arrow"></div>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="stat-num">500+</span>
+        <span class="stat-label">Projects Done</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <span class="stat-num">15+</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <span class="stat-num">300+</span>
+        <span class="stat-label">Happy Clients</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ ABOUT ═══════════════════════════════════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label">WHO WE ARE</div>
+      <div class="about-grid">
+        <div class="about-3d-wrap">
+          <div class="cube-container">
+            <div class="cube">
+              <div class="cube-face cube-front"></div>
+              <div class="cube-face cube-back"></div>
+              <div class="cube-face cube-right"></div>
+              <div class="cube-face cube-left"></div>
+              <div class="cube-face cube-top"></div>
+              <div class="cube-face cube-bottom"></div>
+            </div>
+          </div>
+          <div class="about-canvas-badge">Est. 2009</div>
+        </div>
+        <div class="about-content reveal-left">
+          <h2 class="section-title">Crafting Excellence in<br/><span class="gradient-text">Every Structure</span></h2>
+          <p class="about-desc">G.K Homes is a trusted construction company in Chennai, delivering high-quality residential and commercial projects with modern techniques.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <i class="fas fa-shield-alt"></i>
+              <div>
+                <strong>Quality Assured</strong>
+                <span>ISO-grade materials &amp; processes</span>
+              </div>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-clock"></i>
+              <div>
+                <strong>On-Time Delivery</strong>
+                <span>Always within committed timelines</span>
+              </div>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-rupee-sign"></i>
+              <div>
+                <strong>Best Pricing</strong>
+                <span>Transparent, competitive quotes</span>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary" style="margin-top:2rem;">
+            <i class="fas fa-phone"></i> Talk to Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ SERVICES ═══════════════════════════════════════ -->
+  <section id="services">
+    <div class="container">
+      <div class="section-label">WHAT WE DO</div>
+      <h2 class="section-title text-center">Our <span class="gradient-text">Services</span></h2>
+      <p class="section-subtitle">Comprehensive construction solutions tailored to your vision and budget.</p>
+      <div class="services-grid">
+
+        <div class="service-card reveal-up" data-delay="0">
+          <div class="service-img" style="background-image: url('images/svc_construction_1777972707909.png');">
+            <div class="coin-container-small">
+              <div class="coin">
+                <div class="coin-face coin-front" style="background-image: url('images/svc_construction_1777972707909.png');"><div class="coin-overlay"></div></div>
+                <div class="coin-face coin-back" style="background-image: url('images/svc_construction_1777972707909.png');"><div class="coin-overlay"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="service-content">
+            <h3>Construction of Buildings</h3>
+            <p>From foundation to finishing — we build residential and commercial structures with superior quality materials and craftsmanship that lasts decades.</p>
+            <ul class="service-list">
+              <li><i class="fas fa-check"></i> Residential Buildings</li>
+              <li><i class="fas fa-check"></i> Structural Design</li>
+              <li><i class="fas fa-check"></i> RCC Construction</li>
+            </ul>
+            <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="100">
+          <div class="service-img" style="background-image: url('images/svc_interior_1777972725144.png');">
+            <div class="coin-container-small">
+              <div class="coin">
+                <div class="coin-face coin-front" style="background-image: url('images/svc_interior_1777972725144.png');"><div class="coin-overlay"></div></div>
+                <div class="coin-face coin-back" style="background-image: url('images/svc_interior_1777972725144.png');"><div class="coin-overlay"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="service-content">
+            <h3>Interior Works</h3>
+            <p>Transform your spaces with stunning interiors — false ceilings, modular kitchens, wardrobes, and complete turnkey interior solutions.</p>
+            <ul class="service-list">
+              <li><i class="fas fa-check"></i> False Ceiling</li>
+              <li><i class="fas fa-check"></i> Modular Kitchen</li>
+              <li><i class="fas fa-check"></i> Wardrobes &amp; Furniture</li>
+            </ul>
+            <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="200">
+          <div class="service-img" style="background-image: url('images/svc_tiles_1777972744001.png');">
+            <div class="coin-container-small">
+              <div class="coin">
+                <div class="coin-face coin-front" style="background-image: url('images/svc_tiles_1777972744001.png');"><div class="coin-overlay"></div></div>
+                <div class="coin-face coin-back" style="background-image: url('images/svc_tiles_1777972744001.png');"><div class="coin-overlay"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="service-content">
+            <h3>Tiles &amp; Granite Laying</h3>
+            <p>Expert tile and granite laying works for floors, walls, and outdoor spaces with precision cuts and flawless finishes.</p>
+            <ul class="service-list">
+              <li><i class="fas fa-check"></i> Floor Tiles</li>
+              <li><i class="fas fa-check"></i> Granite Countertops</li>
+              <li><i class="fas fa-check"></i> Wall Cladding</li>
+            </ul>
+            <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="300">
+          <div class="service-img" style="background-image: url('images/svc_commercial_1777972761593.png');">
+            <div class="coin-container-small">
+              <div class="coin">
+                <div class="coin-face coin-front" style="background-image: url('images/svc_commercial_1777972761593.png');"><div class="coin-overlay"></div></div>
+                <div class="coin-face coin-back" style="background-image: url('images/svc_commercial_1777972761593.png');"><div class="coin-overlay"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="service-content">
+            <h3>Commercial Works</h3>
+            <p>Specialized construction for IT offices, warehouses, and godowns built for functionality, compliance, and professional aesthetics.</p>
+            <ul class="service-list">
+              <li><i class="fas fa-check"></i> IT Offices</li>
+              <li><i class="fas fa-check"></i> Godowns &amp; Warehouses</li>
+              <li><i class="fas fa-check"></i> Commercial Fit-outs</li>
+            </ul>
+            <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ PROJECTS ═══════════════════════════════════════ -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label">OUR WORK</div>
+      <h2 class="section-title text-center">Featured <span class="gradient-text">Projects</span></h2>
+      <p class="section-subtitle">A glimpse into our portfolio of excellence across Chennai.</p>
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="residential">Residential</button>
+        <button class="filter-btn" data-filter="interior">Interior</button>
+        <button class="filter-btn" data-filter="commercial">Commercial</button>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+        <div class="project-card" data-category="residential">
+          <div class="project-img" style="background-image: url('images/proj_villa_1777973005336.png'); background-size: cover; background-position: center;">
+            <i class="fas fa-home project-icon"></i>
+            <div class="project-overlay">
+              <h4>Luxury Villa Build</h4>
+              <p>Residential · Adyar, Chennai</p>
+              <button class="project-view" onclick="openLightbox(0)"><i class="fas fa-expand"></i></button>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-category="interior">
+          <div class="project-img" style="background-image: url('images/proj_interior_1777973020369.png'); background-size: cover; background-position: center;">
+            <i class="fas fa-couch project-icon"></i>
+            <div class="project-overlay">
+              <h4>Modern Interior Design</h4>
+              <p>Interior · Anna Nagar, Chennai</p>
+              <button class="project-view" onclick="openLightbox(1)"><i class="fas fa-expand"></i></button>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-category="commercial">
+          <div class="project-img" style="background-image: url('images/proj_it_office_1777973036067.png'); background-size: cover; background-position: center;">
+            <i class="fas fa-laptop-house project-icon"></i>
+            <div class="project-overlay">
+              <h4>IT Office Complex</h4>
+              <p>Commercial · Porur, Chennai</p>
+              <button class="project-view" onclick="openLightbox(2)"><i class="fas fa-expand"></i></button>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-category="residential">
+          <div class="project-img" style="background-image: url('images/proj_apartment_1777973054138.png'); background-size: cover; background-position: center;">
+            <i class="fas fa-building project-icon"></i>
+            <div class="project-overlay">
+              <h4>Apartment Complex</h4>
+              <p>Residential · Arumbakkam, Chennai</p>
+              <button class="project-view" onclick="openLightbox(3)"><i class="fas fa-expand"></i></button>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-category="interior">
+          <div class="project-img" style="background-image: url('images/proj_kitchen_1777973070824.png'); background-size: cover; background-position: center;">
+            <i class="fas fa-th-large project-icon"></i>
+            <div class="project-overlay">
+              <h4>Granite Kitchen Renovation</h4>
+              <p>Interior · Vadapalani, Chennai</p>
+              <button class="project-view" onclick="openLightbox(4)"><i class="fas fa-expand"></i></button>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-category="commercial">
+          <div class="project-img" style="background-image: url('images/proj_godown_1777973087618.png'); background-size: cover; background-position: center;">
+            <i class="fas fa-warehouse project-icon"></i>
+            <div class="project-overlay">
+              <h4>Industrial Godown</h4>
+              <p>Commercial · Ambattur, Chennai</p>
+              <button class="project-view" onclick="openLightbox(5)"><i class="fas fa-expand"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <button class="lightbox-close" id="lightboxClose"><i class="fas fa-times"></i></button>
+    <button class="lightbox-prev" id="lightboxPrev"><i class="fas fa-chevron-left"></i></button>
+    <button class="lightbox-next" id="lightboxNext"><i class="fas fa-chevron-right"></i></button>
+    <div class="lightbox-content" id="lightboxContent"></div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ WHY US ═══════════════════════════════════════ -->
+  <section id="why-us">
+    <div class="container">
+      <div class="section-label">OUR STRENGTHS</div>
+      <h2 class="section-title text-center">Why Choose <span class="gradient-text">G.K Homes?</span></h2>
+      <p class="section-subtitle">We bring together expertise, integrity, and innovation.</p>
+
+      <div class="stats-row">
+        <div class="stat-card reveal-up" data-delay="0">
+          <div class="stat-icon"><i class="fas fa-hard-hat"></i></div>
+          <div class="stat-number" data-target="500">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-card reveal-up" data-delay="100">
+          <div class="stat-icon"><i class="fas fa-users"></i></div>
+          <div class="stat-number" data-target="300">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+        <div class="stat-card reveal-up" data-delay="200">
+          <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
+          <div class="stat-number" data-target="15">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat-card reveal-up" data-delay="300">
+          <div class="stat-icon"><i class="fas fa-award"></i></div>
+          <div class="stat-number" data-target="50">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">Awards Won</div>
+        </div>
+      </div>
+
+      <div class="why-features">
+        <div class="why-feature reveal-left" data-delay="0">
+          <div class="why-icon"><i class="fas fa-medal"></i></div>
+          <div class="why-text">
+            <h4>Premium Quality</h4>
+            <p>Only the finest materials — every nail, beam, and tile chosen for durability and aesthetics.</p>
+          </div>
+        </div>
+        <div class="why-feature reveal-right" data-delay="100">
+          <div class="why-icon"><i class="fas fa-handshake"></i></div>
+          <div class="why-text">
+            <h4>Transparent Dealings</h4>
+            <p>No hidden costs, no surprises — full transparency from quotation to completion.</p>
+          </div>
+        </div>
+        <div class="why-feature reveal-left" data-delay="200">
+          <div class="why-icon"><i class="fas fa-tools"></i></div>
+          <div class="why-text">
+            <h4>Skilled Workforce</h4>
+            <p>Our experienced team of engineers, architects, and craftsmen deliver excellence every time.</p>
+          </div>
+        </div>
+        <div class="why-feature reveal-right" data-delay="300">
+          <div class="why-icon"><i class="fas fa-headset"></i></div>
+          <div class="why-text">
+            <h4>After-Sales Support</h4>
+            <p>We stand by our work long after handover — dedicated support for every client.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ CONTACT ═══════════════════════════════════════ -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label">GET IN TOUCH</div>
+      <h2 class="section-title text-center">Contact <span class="gradient-text">Us</span></h2>
+      <p class="section-subtitle">Ready to build something great? Let's talk!</p>
+
+      <div class="contact-grid">
+        <!-- Info -->
+        <div class="contact-info reveal-left">
+          <div class="contact-info-card">
+            <h3>Let's Build Together</h3>
+            <p>Reach out to us for a free consultation and competitive quote for your project.</p>
+            <div class="contact-details">
+              <div class="contact-detail">
+                <div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                  <strong>Address</strong>
+                  <span>No - 21/6B, Gandhi Road, Jagannath Nagar,<br/>Arumbakkam, Chennai - 600106</span>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <div class="contact-detail-icon"><i class="fas fa-phone"></i></div>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <span><a href="https://wa.me/919282105495" target="_blank" rel="noopener noreferrer">+91 92821 05495</a></span>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <strong>Email</strong>
+                  <span><a href="mailto:gkhomes2023@gmail.com">gkhomes2023@gmail.com</a></span>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <div class="contact-detail-icon"><i class="fas fa-clock"></i></div>
+                <div>
+                  <strong>Working Hours</strong>
+                  <span>Mon – Sat: 9:00 AM – 6:00 PM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Google Maps embed -->
+          <div class="map-wrap">
+            <iframe
+              title="G.K Homes Location"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.4!2d80.2118!3d13.0764!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDA0JzM1LjAiTiA4MMKwMTInNDIuNSJF!5e0!3m2!1sen!2sin!4v1234567890"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form-wrap reveal-right">
+          <form id="contactForm" class="contact-form" action="contact.php" method="POST" novalidate>
+            <input type="hidden" name="csrf_token" id="csrfToken" value="" />
+            <div class="form-group">
+              <label for="name">Full Name <span>*</span></label>
+              <input type="text" id="name" name="name" placeholder="Your Full Name" autocomplete="name" />
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number <span>*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" autocomplete="tel" />
+              <span class="form-error" id="phoneError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" />
+              <span class="form-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="service">Service Required <span>*</span></label>
+              <select id="service" name="service">
+                <option value="">-- Select a Service --</option>
+                <option value="construction">Construction of Buildings</option>
+                <option value="interior">Interior Works</option>
+                <option value="tiles">Tiles &amp; Granite Laying</option>
+                <option value="commercial">Commercial Works</option>
+                <option value="other">Other</option>
+              </select>
+              <span class="form-error" id="serviceError"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message <span>*</span></label>
+              <textarea id="message" name="message" rows="4" placeholder="Describe your project requirements..."></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <div id="formSuccess" class="form-success" style="display:none;">
+              <i class="fas fa-check-circle"></i> Thank you! We'll get back to you within 24 hours.
+            </div>
+            <div id="formError" class="form-error-global" style="display:none;">
+              <i class="fas fa-exclamation-circle"></i> Something went wrong. Please try again.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ FOOTER ═══════════════════════════════════════ -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <span class="logo-gk">GK</span>
+              <span class="logo-homes">HOMES</span>
+            </div>
+            <p>Building dreams into reality since 2009. Your trusted construction partner in Chennai.</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+              <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#services">Construction</a></li>
+              <li><a href="#services">Interior Works</a></li>
+              <li><a href="#services">Tiles &amp; Granite</a></li>
+              <li><a href="#services">Commercial Works</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h4>Contact Info</h4>
+            <p><i class="fas fa-map-marker-alt"></i> No - 21/6B, Gandhi Road, Jagannath Nagar, Arumbakkam, Chennai - 600106</p>
+            <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/919282105495" target="_blank" rel="noopener noreferrer">+91 92821 05495</a></p>
+            <p><i class="fas fa-envelope"></i> <a href="mailto:gkhomes2023@gmail.com">gkhomes2023@gmail.com</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2024 G.K Homes. All rights reserved. | Designed with <i class="fas fa-heart" style="color:#f59e0b;"></i> in Chennai</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <!-- Main JS -->
+  <script src="script.js"></script>
+</body>
+</html>
